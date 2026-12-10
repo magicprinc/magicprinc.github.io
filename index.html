@@ -1,0 +1,334 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Andrej Fink (magicprinc). Java, Groovy, Spring Boot, Vert.x, Jmix, MSSQL Server, MySQL, Apache Ignite, NATS, Kafka and telecom. Selected open-source projects and upstream work."><title>Andrej Fink · Open-source engineering</title><script>(()=>{let saved;try{saved=localStorage.getItem("fink-theme")}catch{}document.documentElement.dataset.tone=saved==="light"||saved==="dark"?saved:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"})();</script><style>:root{color-scheme:light;--bg:#f4f7fc;--panel:#fff;--ink:#071222;--muted:#425267;--line:#cbd6e5;--accent:#004ccc;--on:#fff;--glow:#dbe9ff;--hover:#e6eefb;--panel-shadow:0 12px 40px #17376612;--sans:Inter,Roboto,Tahoma,sans-serif;--mono:"JetBrainsMono NF","JetBrainsMono Nerd Font","JetBrainsMono NFM","JetBrainsMono Nerd Font Mono","JetBrains Mono",Consolas,monospace}
+:root[data-tone=dark]{color-scheme:dark;--bg:#0e1320;--panel:#171f30;--ink:#f0f5ff;--muted:#b4c3dd;--line:#354762;--accent:#afc8ff;--on:#101a31;--glow:#25395f;--hover:#25314a;--panel-shadow:0 16px 45px #01061383}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:400 1rem/1.6 var(--sans)}h1,h2,h3,p,pre,dl{margin:0}a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}a:hover{text-decoration-thickness:2px}button{font:inherit;cursor:pointer}.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);background:var(--panel);padding:1rem;z-index:10}.skip:focus{transform:none}.wrap{width:min(1200px,100%);margin:auto;padding-inline:clamp(20px,5.5vw,80px)}.k,.cap,.filename,pre,.id span,.expert-panel dd,.record-list h3,.navlinks,.theme{font-family:var(--mono)}.k{font-size:.875rem;letter-spacing:.065em;text-transform:uppercase;font-weight:600;color:var(--accent);line-height:1.55}.theme{padding:9px 15px;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;font-size:.81rem;background:var(--panel);border-bottom:1px solid var(--line);color:var(--muted)}.theme button,.toggle button{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:5px 12px}.theme button[aria-pressed=true],.toggle button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-block:20px;border-bottom:1px solid var(--line)}.nav a{text-decoration:none}.id{font-weight:750}.id span{margin-left:8px;font-size:.82rem;color:var(--muted);font-weight:400}.navlinks{display:flex;gap:clamp(10px,2.4vw,27px);flex-wrap:wrap;font-size:.85rem}.hero{padding-block:clamp(40px,7vw,98px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:clamp(28px,6vw,82px)}.hero h1{font-size:clamp(3.1rem,6.65vw,6.55rem);font-weight:780;letter-spacing:-.06em;line-height:1.03;margin-block:14px 14px}.lede{font-size:clamp(1.13rem,2.1vw,1.39rem);line-height:1.48;color:var(--muted);max-width:29ch;margin-bottom:24px}.tags i{display:inline-block;width:4px;height:4px;border-radius:50%;background:currentColor;vertical-align:middle;margin:0 6px}.cta{display:inline-block;border-radius:8px;background:var(--accent);color:var(--on);font-weight:680;padding:10px 16px;text-decoration:none}.expert-panel{min-width:0;background:linear-gradient(150deg,var(--glow),var(--panel) 76%);border:1px solid var(--line);border-radius:17px;padding:clamp(17px,3vw,30px);box-shadow:var(--panel-shadow)}.expert-panel .k{margin-bottom:13px}.expert-panel dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px;border-top:1px solid var(--line);padding-block:10px}.expert-panel dt{font-weight:650}.expert-panel dd{font-size:.875rem;color:var(--muted);line-height:1.65}.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);margin-bottom:37px}.paths a{padding:13px 15px;text-decoration:none;border-right:1px solid var(--line)}.paths a:hover{background:var(--hover)}.paths a:last-child{border:0}.paths strong,.paths span{display:block}.paths span{color:var(--muted);font-size:.875rem}.sec,.case,.contact{padding-block:24px 39px;border-top:1px solid var(--line)}.sec h2,.contact h2,.case h2{font-size:clamp(1.9rem,4vw,3.8rem);line-height:1.1;letter-spacing:-.045em;font-weight:740;margin-block:7px 17px}.case .product{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:27px;align-items:center}.case p:not(.k),.proof article p:not(.k),.contact p:not(.k),.record-list article>p{color:var(--muted);margin-bottom:10px}.demo{min-width:0;background:#111b2c;color:#f0f5ff;border:1px solid #405270;border-radius:12px;overflow:hidden}.cap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:11px 13px;background:#1d2b45;font-size:.81rem}.cap em{font-size:.75rem;color:#c1d3f0;font-style:normal}.filename{padding:10px 13px;font-size:.85rem;color:#d9e7ff}.demo pre{font-size:.875rem;line-height:1.6;padding:6px 0 12px;overflow:auto}.demo pre span{display:block;padding-inline:13px;min-width:max-content}.plus{color:#b4f7e1;background:#183c3a}.minus{color:#ffabb9;background:#44263a}.toggle{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.project-note{font-size:.85rem;margin-top:8px}.record-list article,.proof article{border-top:1px solid var(--line);padding-block:13px;display:grid;gap:9px 20px;align-items:center}.record-list article{grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,.6fr)}.record-list h3{font-size:1.22rem;overflow-wrap:anywhere;letter-spacing:-.025em}.record-list .evidence{justify-self:end;font-weight:630;font-size:.88rem}.proof article{grid-template-columns:minmax(0,1fr) minmax(0,3fr);align-items:start}.proof article h3{font-size:1.14rem;margin-bottom:4px}.contact{max-width:48rem}.contact p:not(.k){margin-bottom:16px}footer{border-top:1px solid var(--line);padding-block:17px;color:var(--muted);font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:12px}[hidden]{display:none!important}
+@media(max-width:800px){.hero,.case .product{grid-template-columns:1fr}.hero{align-items:start}.hero h1{margin-top:5px}.expert-panel{max-width:610px}}@media(max-width:560px){.id span{display:none}.navlinks{gap:9px;font-size:.78rem}.paths,.proof article,.record-list article{grid-template-columns:1fr}.paths a{border-right:0;border-bottom:1px solid var(--line)}.expert-panel dl div{grid-template-columns:1fr;gap:2px}.record-list .evidence{justify-self:start}.theme span{font-size:.77rem}}/* Responsive type: keep all columns shrinkable, including at 320px. */
+body{line-height:1.55}.wrap{min-width:0}.hero h1{font-size:clamp(2.35rem,6.12vw,5.25rem);font-weight:680;letter-spacing:-.043em;line-height:1.08;overflow-wrap:anywhere}.sec h2,.contact h2{font-size:clamp(1.65rem,3.8vw,3.1rem);letter-spacing:-.03em}.lede{max-width:37ch;line-height:1.55}.k{font-weight:500;letter-spacing:.04em}.record-list h3,.navlinks{font-family:var(--sans)}.record-list h3{font-weight:680;letter-spacing:-.018em}.id,.navlinks,.paths a,.expert-panel dd,.record-list article>* ,.proof article>*{min-width:0;overflow-wrap:anywhere}.proof article h3{line-height:1.35}.theme button,.navlinks a{white-space:normal}.cta{max-width:100%;overflow-wrap:anywhere}.expert-panel dd{margin:0}.navlinks{justify-content:flex-end}
+@media(max-width:440px){.hero{gap:20px;padding-block:29px 34px}.hero h1{margin-block:8px 11px}.nav{flex-wrap:wrap;gap:6px 12px}.navlinks{justify-content:flex-start}.expert-panel{padding:14px}.record-list .evidence{padding-bottom:2px}.wrap{padding-inline:clamp(14px,4.7vw,22px)}.paths{margin-bottom:24px}}.nav{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px 20px}.theme-picker{display:flex;align-items:center;justify-self:end;padding:2px;gap:2px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}.theme-picker button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;color:var(--muted);background:transparent}.theme-picker button:hover{background:var(--hover);color:var(--ink)}.theme-picker button[aria-pressed=true]{background:var(--accent);color:var(--on)}@media(max-width:560px){.nav{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding-block:12px}.theme-picker{grid-column:2;grid-row:1}.navlinks{grid-column:1/-1;justify-content:flex-start}}
+:root{--bg:#f4f3ef;--panel:#fffdfa;--ink:#121e28;--muted:#465762;--line:#cbd2d0;--accent:#116267;--on:#fff;--glow:#dcece7;--hover:#e6eeea;--signal:#995037;--panel-shadow:0 12px 38px #123b3510}
+:root[data-tone=dark]{--bg:#10191e;--panel:#17252b;--ink:#eff5f1;--muted:#bdcbc9;--line:#384b4f;--accent:#91d6c9;--on:#102722;--glow:#203d40;--hover:#253a3f;--signal:#ffb48e;--panel-shadow:0 16px 40px #02090b65}
+body{font-size:clamp(1rem,.96rem + .19vw,1.08rem);line-height:1.59;font-kerning:normal;font-optical-sizing:auto}
+.hero h1{font-size:clamp(2.5rem,5.9vw,5.65rem);font-weight:690;letter-spacing:-.042em;line-height:1.04;text-wrap:balance}
+.lede{font-size:clamp(1.09rem,1rem + .6vw,1.42rem);max-width:35ch;text-wrap:pretty}.sec h2,.contact h2{font-weight:660;letter-spacing:-.037em;text-wrap:balance}.k,.rowtag{font-family:var(--mono);letter-spacing:.045em;font-size:.73rem;font-weight:550}
+.record-list article{grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);align-items:baseline;gap:4px 30px;padding:13px 10px 13px 0}.record-list article>p{margin:0;text-wrap:pretty}.record-list h3{line-height:1.29;font-size:1.13rem;letter-spacing:-.017em}.record-list h3 a{text-decoration:none}.record-list h3 a:hover{text-decoration:underline}.rowtag{color:var(--muted);margin-top:3px}.record-list article>p a{color:var(--accent);text-decoration-color:currentColor}.record-list article>p a:hover{text-decoration-color:currentColor}.expert-panel dd{font-size:.84rem}
+.signal{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);position:relative}.signal-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.signal .k{margin:0}.trace{padding:3px 8px;color:var(--accent);background:var(--panel);border:1px solid var(--line);border-radius:5px;font-size:.78rem}.trace:hover{background:var(--hover)}.routing{display:block;width:100%;margin-top:5px;max-height:80px}.routing text{text-anchor:middle;fill:var(--muted);font:10px var(--mono);letter-spacing:.065em}.routing-base,.routing-branch{stroke:var(--accent);stroke-width:1.1;fill:none}.routing-branch{opacity:.42;stroke-dasharray:3 4}.junction{fill:var(--panel);stroke:var(--accent);stroke-width:1.35}.pulse{fill:var(--signal);opacity:0}.signal-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hero .tags i{color:var(--signal)}
+@media(max-width:560px){.record-list article{grid-template-columns:minmax(0,1fr);padding-block:11px;gap:5px}.record-list h3{font-size:1.06rem}}
+@media(prefers-reduced-motion:reduce){.pulse{display:none}}
+:root{--bg:#f4f4ef;--panel:#fffefa;--ink:#172629;--muted:#455854;--line:#cbd6cf;--accent:#205e55;--glow:#e3eee7;--hover:#e9f1eb;--signal:#984e35}
+:root[data-tone=dark]{--bg:#121c1d;--panel:#1a2829;--ink:#f0f5ef;--muted:#bdcdc5;--line:#3a514d;--accent:#9adcc6;--glow:#203b35;--hover:#29423d;--signal:#fbb18e}
+.hero{padding-block:clamp(28px,5.2vw,66px);gap:clamp(20px,5vw,62px)}.hero h1{font-size:clamp(2rem,4.35vw,4rem);font-weight:670;letter-spacing:-.043em;margin-block:0 12px}.lede{font-size:clamp(1.02rem,.98rem + .28vw,1.22rem);max-width:39ch;line-height:1.55}.sec h2,.contact h2{font-size:clamp(1.55rem,2.7vw,2.4rem);letter-spacing:-.034em}.stack{display:grid;gap:0;list-style:none;padding:0;margin:0;font:580 clamp(.92rem,.89rem + .19vw,1.02rem)/1.45 var(--sans);letter-spacing:-.01em}.stack li{display:flex;flex-wrap:wrap;column-gap:.57em;row-gap:.22em;padding:8px 0}.stack li+li{border-top:1px solid var(--line)}.stack span{white-space:nowrap;display:inline-flex;align-items:baseline;gap:.57em}.stack span+span::before{content:"•";color:var(--accent);opacity:.76}.signal{margin-top:7px}.record-list article>p{line-height:1.56}
+.wrap .hero{position:relative;isolation:isolate}
+.hero .expert-panel{background:linear-gradient(150deg,color-mix(in srgb,var(--glow) 89%,transparent),color-mix(in srgb,var(--panel) 95%,transparent) 82%)}
+:root[data-tone=dark]{--bg:#0e1214}
+body{isolation:isolate}.hyperspace{position:fixed;inset:0;display:none;width:100%;height:100%;z-index:-1;pointer-events:none}
+:root[data-tone=dark] .hyperspace{display:block}:root[data-tone=dark] .hero .circuit{display:none}
+.theme-picker .motion-toggle{width:32px;height:40px;margin-inline:2px 3px;border-radius:20px}
+.theme-picker .motion-toggle[aria-pressed=true]{background:transparent;color:var(--muted);border:1px dashed var(--line)}
+
+/* A single graph drives the wires and their transient signals. */
+.hero .circuit{position:absolute;z-index:-1;pointer-events:none;inset:var(--wire-top,0px) 0 auto var(--wire-left,34%);width:calc(100% - var(--wire-left,34%));height:var(--wire-height,100%);display:block;mask-image:linear-gradient(to right,#000a,#000 10%,#000 95%,#0008)}
+.circuit path{fill:none;vector-effect:non-scaling-stroke}
+.circuit-wires{stroke:var(--accent);stroke-width:1.04;opacity:.27}.circuit-wires .neighbor{opacity:.52}
+.circuit-signals path{stroke:#fff;stroke-opacity:.4;stroke-width:.55;stroke-linecap:butt;stroke-linejoin:round}.circuit-head{fill:#fff;stroke:none;filter:drop-shadow(0 0 1.4px #436b97) drop-shadow(0 0 2.4px #7597b8b0)}
+:root[data-motion=paused] .circuit-signals{visibility:hidden}
+
+/* Warm paper with ink-blue links: color is a hierarchy cue, not a hiring signal. */
+:root:not([data-tone=dark]){--bg:#f7f6f1;--panel:#fffefa;--ink:#172334;--muted:#465769;--line:#d2ddd9;--accent:#245d72;--glow:#e3eeed;--hover:#eaf1f2;--signal:#995324}
+.theme-picker .motion-toggle{width:44px;height:44px;margin-inline:0;padding:0}
+.namehero .lede{margin-bottom:10px}.architecture-case{max-width:47ch;color:var(--ink);font-size:clamp(.97rem,.93rem + .24vw,1.08rem);line-height:1.55;margin-bottom:22px;text-wrap:pretty}.architecture-case strong{font-weight:680}
+</style></head><body><canvas class="hyperspace" aria-hidden="true"></canvas><a class="skip" href="#content">Skip to content</a><header class="wrap"><nav class="nav" aria-label="Main"><a class="id" href="https://github.com/magicprinc">Andrej Fink <span>@magicprinc</span></a><div class="navlinks"><a href="#projects">Projects</a><a href="#upstream">Upstream</a><a href="#about">About</a></div><div class="theme-picker" role="group" aria-label="Appearance" hidden><button type="button" data-tone="light" aria-label="Light theme" title="Light theme" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg></button><button type="button" data-tone="dark" aria-label="Dark theme" title="Dark theme" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg></button><button type="button" class="motion-toggle" aria-pressed="false" aria-label="Pause background motion" title="Pause background motion" hidden><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5v10m6-10v10"/></svg></button></div></nav></header><main id="content" class="wrap">
+<section class="hero namehero"><svg class="circuit" viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="circuit-wires"></g><g class="circuit-signals"></g></svg><div><h1>Andrej Fink</h1><p class="lede">I build Java backends for data and telecom systems.</p><p class="architecture-case">I redesigned an SMS platform, consolidating <strong><span class="circuit-origin">300</span> microservices</strong> into <strong>10 loosely coupled, scalable monoliths</strong>. I also contributed to implementation and load testing. The resulting cluster handles <strong>40,000 SMS messages per second</strong>.</p><a class="cta" href="#projects">Explore my projects</a></div><div class="expert-panel" aria-label="Areas of expertise"><ul class="stack" aria-label="Technical skills"><li><span>JVM</span><span>Java</span><span>Groovy</span></li><li><span>Spring Boot</span><span>Vert.x</span><span>Jmix</span></li><li><span>MSSQL Server</span><span>MySQL</span><span>Apache Ignite</span></li><li><span>NATS</span><span>Apache Kafka</span><span>SMS</span><span>VoIP</span></li></ul></div></section>
+<nav class="paths" aria-label="Explore the portfolio"><a href="#projects"><strong>Explore my projects</strong><span>Code, releases and examples.</span></a><a href="#upstream"><strong>See my upstream work</strong><span>Pull requests, issues and technical discussions.</span></a><a href="#about"><strong>Get to know my work</strong><span>See how I approach engineering.</span></a></nav>
+
+<section class="sec" id="projects"><p class="k">MY PROJECTS</p><h2>Selected repositories</h2><div class="record-list"><article><div><h3><a href="https://github.com/magicprinc/hibean">HiBean</a></h3><p class="rowtag">Java / data</p></div><p>HikariCP integration for Ebean ORM.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/jsoup.json">json4jsoup</a></h3><p class="rowtag">Java / parsing</p></div><p>Parse JSON in Java and query it with jsoup selectors.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/mssqldump">mssqldump</a></h3><p class="rowtag">SQL Server / CLI</p></div><p>Export one SQL file per schema object for clean Git diffs and dependency-ordered restores.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/python-mcp">python-mcp</a></h3><p class="rowtag">Agents / Python</p></div><p>Persistent Python REPL sessions for OpenCode chats.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/AtlaWire">AtlaWire</a></h3><p class="rowtag">Developer tooling</p></div><p>Tools for self-hosted Jira, Confluence and Bitbucket. In development.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/dsh-chat-atlas">dsh-chat-atlas</a></h3><p class="rowtag">Developer tooling</p></div><p>A chat minimap for DSH: find matches, see where they are, and jump straight to them.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/SmallRyeConfig-SpringBoot">SmallRyeConfig-SpringBoot</a></h3><p class="rowtag">Java / configuration</p></div><p>A working example of SmallRye Config in Spring Boot.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/SmallRyeFaultToleranceSpring">SmallRyeFaultToleranceSpring</a></h3><p class="rowtag">Java / resilience</p></div><p>A Spring integration example for SmallRye Fault Tolerance.</p></article>
+<article><div><h3><a href="https://github.com/magicprinc/fastutil-concurrent-wrapper">fastutil-concurrent-wrapper</a></h3><p class="rowtag">Java / collections · fork</p></div><p>A fork of the concurrent wrappers for fastutil primitive maps; see the <a href="https://github.com/magicprinc/fastutil-concurrent-wrapper/pull/1">changes in this fork</a>.</p></article></div></section>
+<section class="sec" id="upstream"><p class="k">OPEN-SOURCE CONTRIBUTIONS</p><h2>Work beyond my repositories</h2><div class="record-list"><article><div><h3><a href="https://github.com/nats-io/nats.java">NATS Java</a></h3><p class="rowtag">Messaging</p></div><p>Contributed <a href="https://github.com/nats-io/nats.java/pull/1385">message-header fixes</a> (merged); proposed a <a href="https://github.com/nats-io/nats.java/pull/1394">more compact JSON representation</a>.</p></article>
+<article><div><h3><a href="https://github.com/eclipse-vertx/vert.x">Vert.x</a></h3><p class="rowtag">JVM runtime</p></div><p>Proposed faster <a href="https://github.com/eclipse-vertx/vert.x/pull/5001">JSON object</a> and <a href="https://github.com/eclipse-vertx/vert.x/pull/5002">array operations</a>, a <a href="https://github.com/eclipse-vertx/vert.x/pull/4958">Future fast path</a>, and simpler <a href="https://github.com/eclipse-vertx/vert.x/pull/4957">EventBus code</a>.</p></article>
+<article><div><h3><a href="https://github.com/softwaremill/jox">Jox</a></h3><p class="rowtag">Concurrency</p></div><p>Merged contributions on <a href="https://github.com/softwaremill/jox/pull/188">structured-concurrency memory use</a>, <a href="https://github.com/softwaremill/jox/pull/186">micro-optimizations</a> and <a href="https://github.com/softwaremill/jox/pull/194">channel send and select</a>.</p></article>
+<article><div><h3><a href="https://github.com/vigna/fastutil">fastutil</a></h3><p class="rowtag">Collections</p></div><p>Merged improvements to <a href="https://github.com/vigna/fastutil/pull/360">byte-array streams</a> and <a href="https://github.com/vigna/fastutil/pull/356">FIFO queues</a>; proposed <a href="https://github.com/vigna/fastutil/pull/357">heap priority queue improvements</a>.</p></article>
+<article><div><h3><a href="https://github.com/smallrye/smallrye-fault-tolerance">SmallRye Fault Tolerance</a></h3><p class="rowtag">Resilience</p></div><p>Merged <a href="https://github.com/smallrye/smallrye-fault-tolerance/pull/929">overflow-safe time conversions</a> and <a href="https://github.com/smallrye/smallrye-fault-tolerance/pull/930">precondition optimizations</a>; proposed a <a href="https://github.com/smallrye/smallrye-fault-tolerance/pull/1015">blocking bulkhead with a virtual queue</a>.</p></article>
+<article><div><h3><a href="https://github.com/apache/ignite">Apache Ignite</a></h3><p class="rowtag">Data infrastructure</p></div><p>Proposed <a href="https://github.com/apache/ignite/pull/13158">JDK 25 compatibility tests</a> without changing the JDK 11 build baseline.</p></article>
+<article><div><h3><a href="https://github.com/ebean-orm/examples">Ebean</a></h3><p class="rowtag">ORM examples</p></div><p>Proposed <a href="https://github.com/ebean-orm/examples/pull/13">dependency, Lombok and Error Prone updates</a> for the examples.</p></article>
+<article><div><h3><a href="https://github.com/jamtheradar/SQLExtended">SQLExtended</a></h3><p class="rowtag">Schema tooling</p></div><p>Proposed a <a href="https://github.com/jamtheradar/SQLExtended/issues/21">shared SQL Server fixture</a> to compare schema exporters. The maintainer added a compatible export layout.</p></article>
+<article><div><h3><a href="https://github.com/Auto-Explore/GitComet">GitComet</a></h3><p class="rowtag">Diff review</p></div><p>Proposed <a href="https://github.com/Auto-Explore/GitComet/issues/870">clearer intraline changes</a>, <a href="https://github.com/Auto-Explore/GitComet/issues/871">case-insensitive comparison</a>, a <a href="https://github.com/Auto-Explore/GitComet/issues/872">focused inline preview</a> and an <a href="https://github.com/Auto-Explore/GitComet/issues/873">interactive minimap</a>.</p></article>
+<article><div><h3><a href="https://github.com/hechtcarmel/jetbrains-index-mcp-plugin">IDE Index MCP</a></h3><p class="rowtag">IDE tooling</p></div><p>Reported how <a href="https://github.com/hechtcarmel/jetbrains-index-mcp-plugin/issues/487">external edits and unsaved editor buffers can conflict</a>; requested file-scoped synchronization.</p></article>
+<article><div><h3><a href="https://github.com/DetachHead/rebased">Rebased</a></h3><p class="rowtag">IDE tooling</p></div><p>Reported IntelliJ integration errors <a href="https://github.com/DetachHead/rebased/issues/404">on open</a> and <a href="https://github.com/DetachHead/rebased/issues/403">during normal use</a>.</p></article>
+<article><div><h3><a href="https://github.com/anomalyco/opencode">OpenCode</a></h3><p class="rowtag">Agent tooling</p></div><p>Reported <a href="https://github.com/anomalyco/opencode/issues/68881">Find jumping away from the current reading position</a>; proposed <a href="https://github.com/anomalyco/opencode/issues/65940">a session activity log</a> and <a href="https://github.com/anomalyco/opencode/issues/67533">artifact access to session search</a>.</p></article>
+<article><div><h3><a href="https://github.com/CommandCodeAI/desktop">Command Code Desktop</a></h3><p class="rowtag">Agent tooling</p></div><p>Reported a <a href="https://github.com/CommandCodeAI/desktop/issues/194">Windows save failure</a> and requested <a href="https://github.com/CommandCodeAI/desktop/issues/184">conversation search</a> and <a href="https://github.com/CommandCodeAI/desktop/issues/177">a stacked diff layout</a>.</p></article>
+<article><div><h3><a href="https://github.com/yotsuda/SplashShell">SplashShell</a></h3><p class="rowtag">Terminal tooling</p></div><p>Merged a <a href="https://github.com/yotsuda/SplashShell/pull/18">console ownership fix</a>; proposed <a href="https://github.com/yotsuda/SplashShell/issues/28">one-shot execution</a> and <a href="https://github.com/yotsuda/SplashShell/issues/29">stable console IDs</a>.</p></article></div></section>
+<section id="about" class="contact"><p class="k">ABOUT</p><h2>Make the change easy to inspect.</h2><p>My work spans Java backends, relational databases, event-driven messaging, and telecom. My open-source tools reflect how I work: make changes visible and give the next engineer a way to verify them. If you have an idea or a bug in one of my projects, an issue with a small example is a good starting point.</p><a class="cta" href="https://github.com/magicprinc">Find me on GitHub</a></section></main>
+<footer><div class="wrap"><span>Andrej Fink · @magicprinc</span><a href="#content">Back to top</a></div></footer><script>(()=>{const root=document.documentElement,picker=document.querySelector(".theme-picker"),buttons=[...picker.querySelectorAll("button[data-tone]")],system=matchMedia("(prefers-color-scheme: dark)");let saved;try{saved=localStorage.getItem("fink-theme")}catch{}let chosen=saved==="light"||saved==="dark";function show(tone){root.dataset.tone=tone;for(const button of buttons)button.setAttribute("aria-pressed",String(button.dataset.tone===tone))}show(root.dataset.tone);picker.hidden=false;for(const button of buttons)button.addEventListener("click",()=>{chosen=true;show(button.dataset.tone);try{localStorage.setItem("fink-theme",button.dataset.tone)}catch{}});system.addEventListener("change",({matches})=>{if(!chosen)show(matches?"dark":"light")})})();</script><script>(() => {
+  const canvas = document.querySelector(".hyperspace");
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  const root = document.documentElement;
+  const duration = 4650;
+  let frame = 0, wait = 0, started = 0, width = 0, height = 0, active = false;
+  let seed = 193671;
+  const rnd = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
+  const layers = [
+    { count: 44, speed: .32, shine: .22, thickness: .85, trail: .06, rgb: "158,184,212" },
+    { count: 35, speed: .68, shine: .34, thickness: 1, trail: .105, rgb: "175,204,217" },
+    { count: 23, speed: 1.15, shine: .49, thickness: 1.15, trail: .18, rgb: "209,229,234" }
+  ];
+  const makeStars = () => layers.flatMap(layer => Array.from({length:layer.count}, () => ({
+    ...layer, angle:rnd()*Math.PI*2, radius:.045+rnd()*.68, weight:.52+rnd()*.48
+  })));
+  let stars=makeStars();
+  const rgba = (rgb, alpha) => "rgba("+rgb+","+alpha+")";
+  function draw(progress) {
+    ctx.clearRect(0,0,width,height);
+    const cx=width/2, cy=height/2;
+    const spread=progress*(.58+.42*progress);
+    const ease=Math.min(1,progress*8)*Math.min(1,(1-progress)*5);
+    ctx.lineCap="round";
+    for (const star of stars) {
+      const dx=Math.cos(star.angle)*cx, dy=Math.sin(star.angle)*cy;
+      const r=star.radius+star.speed*spread;
+      const x=cx+dx*r, y=cy+dy*r;
+      const base=star.shine*star.weight;
+      if (progress === 0 || progress === 1) {
+        const pos=progress===1 ? (star.radius*1.35+.14) : star.radius;
+        ctx.fillStyle=rgba(star.rgb,base*.57);
+        ctx.beginPath();ctx.arc(cx+dx*pos,cy+dy*pos,star.thickness*.74,0,Math.PI*2);ctx.fill();
+        continue;
+      }
+      const tail=Math.max(.015,r-(.012+star.trail*ease)*Math.min(1,r+.18));
+      const tx=cx+dx*tail, ty=cy+dy*tail;
+      const color=ctx.createLinearGradient(tx,ty,x,y);
+      color.addColorStop(0,rgba(star.rgb,0));
+      color.addColorStop(1,rgba(star.rgb,base*(.4+.6*ease)));
+      ctx.strokeStyle=color;ctx.lineWidth=star.thickness;
+      ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(x,y);ctx.stroke();
+    }
+  }
+  function fit() {
+    width=canvas.clientWidth; height=canvas.clientHeight;
+    if (!width || !height) return;
+    const ratio=Math.min(devicePixelRatio||1,2);
+    canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);
+    ctx.setTransform(canvas.width/width,0,0,canvas.height/height,0,0);
+  }
+  function tick(now) {
+    const progress=Math.min(1,(now-started)/duration);
+    draw(progress);
+    if(progress<1) frame=requestAnimationFrame(tick);
+    else {
+      frame=0;
+      wait=setTimeout(jump,4300+Math.random()*3900);
+    }
+  }
+  function jump() {
+    wait=0;
+    stars=makeStars();
+    started=performance.now();
+    draw(0);frame=requestAnimationFrame(tick);
+  }
+  function sync() {
+    const dark=root.dataset.tone==="dark";
+    if (frame) cancelAnimationFrame(frame);
+    clearTimeout(wait);
+    wait=frame=0; active=dark;
+    if (!active) return;
+    fit();
+    if (document.hidden || root.dataset.motion==="paused") { draw(1);return; }
+    jump();
+  }
+  new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:["data-tone","data-motion"]});
+  document.addEventListener("visibilitychange",sync);
+  addEventListener("resize",() => {if(active){fit();draw(frame ? Math.min(1,(performance.now()-started)/duration) : 1);}});
+  sync();
+})();</script>
+<script>(() => {
+  const button=document.querySelector(".motion-toggle"), root=document.documentElement;
+  const preference=matchMedia("(prefers-reduced-motion: reduce)");
+  let paused=preference.matches;
+  function show() {
+    root.dataset.motion=paused?"paused":"running";
+    const label=paused?"Play motion":"Pause motion";
+    button.removeAttribute("aria-pressed");
+    button.querySelector("path").setAttribute("d",paused?"M6 4l8 6-8 6Z":"M7 5v10m6-10v10");
+    button.setAttribute("aria-label",label);
+    button.title=label;
+  }
+  show();button.hidden=false;
+  button.addEventListener("click",()=>{paused=!paused;show()});
+  preference.addEventListener("change",({matches})=>{paused=matches;show()});
+})();</script>
+<script>(() => {
+  const svg = document.querySelector(".circuit");
+  const wires = svg.querySelector(".circuit-wires"), signals = svg.querySelector(".circuit-signals");
+  const root = document.documentElement;
+  const ns = "http://www.w3.org/2000/svg";
+  const point = (x, y) => ({x, y, outgoing:[]});
+  const sink = point(700,150), exit = point(820,150);
+  const nodes = [sink,exit], edges = [];
+  // Quieter neighboring traces carry no demo traffic.
+  const neighbors=[
+    "M0 94H76V110H132V94H190",
+    "M0 206H66V194H120V208H187",
+    "M554 29H637V52H753V73H800",
+    "M558 272H647V250H755V228H800"
+  ];
+  for (const d of neighbors) {
+    const trace=document.createElementNS(ns,"path");
+    trace.setAttribute("d",d);trace.setAttribute("class","neighbor");wires.append(trace);
+  }
+  function connect(from,to,turns=[],time) {
+    const points = [from,...turns.map(([x,y])=>({x,y})),to];
+    const d = points.map(({x,y},i) => (i ? "L" : "M")+x+" "+y).join(" ");
+    const distances=[0];
+    for(let i=1;i<points.length;i++){
+      const a=points[i-1], b=points[i];
+      distances.push(distances[i-1]+Math.abs(b.x-a.x)+Math.abs(b.y-a.y));
+    }
+    const length=distances.at(-1);
+    const add = parent => {
+      const path = document.createElementNS(ns,"path");
+      path.setAttribute("d",d); parent.append(path); return path;
+    };
+    const wire=add(wires);
+    const light=document.createElementNS(ns,"path"); signals.append(light);
+    const head=document.createElementNS(ns,"ellipse");
+    head.setAttribute("class","circuit-head");
+    head.style.display="none";
+    signals.append(head);
+    const edge = {to,wire,light,head,points,distances,length,time:2*(time??length*3)};
+    from.outgoing.push(edge);edges.push(edge);
+  }
+  const sources = [
+    {y:46, start:124, end:474, mid:585, branches:[20,72]},
+    {y:150,start:218, end:523, mid:638, branches:[98,150,202]},
+    {y:254,start:185, end:499, mid:605, branches:[228,280]}
+  ].map(({y,start,end,mid,branches},i) => {
+    const source=point(-20,y+(i===0?13:i===2?-13:0)), split=point(start,y), join=point(end,y);
+    nodes.push(source,split,join);
+    const xA=32+i*16,xB=start-38, offset=i===0?-14:i===1?14:14;
+    connect(source,split,[[xA,source.y],[xA,y+offset],[xB,y+offset],[xB,y]]);
+    // Give siblings the same arrival time, so tails meet instead of making a second pulse.
+    const zigzags = branches.map((h,j) => {
+      const first=start+(end-start)*(.19+j*.095);
+      const second=end-(end-start)*(.19+j*.072);
+      const jog=h+Math.sign(y-h)*Math.min(16,Math.abs(y-h)*.42);
+      return [[start,h],[first,h],[first,jog],[second,jog],[second,h],[end,h]];
+    });
+    const arrival = Math.max(...zigzags.map(points => {
+      const [x0,h]=points[0], jog=points[2][1];
+      return end-x0+2*Math.abs(y-h)+2*Math.abs(h-jog);
+    }))*3;
+    for(const points of zigzags) connect(split,join,points,arrival);
+    const shoulder=y===sink.y?y:y+Math.sign(sink.y-y)*52;
+    connect(join,sink,[[mid,y],[mid,shoulder],[sink.x,shoulder]]);
+    return source;
+  });
+  connect(sink,exit,[[740,sink.y],[740,132],[782,132],[782,exit.y]]);
+  nodes.sort((a,b)=>a.x-b.x);
+  const plans = sources.map(source => {
+    const at=new Map([[source,0]]), steps=[];
+    for(const node of nodes) {
+      if(!at.has(node)) continue;
+      for(const edge of node.outgoing) {
+        const begin=at.get(node), end=begin+edge.time;
+        steps.push({...edge,begin,end,tail:edge.time/edge.length*5});
+        at.set(edge.to,Math.max(at.get(edge.to)??0,end));
+      }
+    }
+    return {steps, duration:Math.max(...steps.map(step=>step.end+step.tail))};
+  });
+  let timer=0, frame=0, inView=true, last=-1, enabled=false;
+  const clear=()=>{for(const {light,head} of edges){light.removeAttribute("d");head.style.display="none"}};
+  const allowed=()=>inView&&!document.hidden&&root.dataset.tone==="light"&&root.dataset.motion!=="paused";
+  const clamp=x=>Math.max(0,Math.min(1,x));
+  const routes=[];
+  function nextRoute() {
+    // Random order, without favoring a route or repeating across rounds.
+    if(!routes.length) {
+      routes.push(...plans.keys());
+      for(let i=routes.length-1;i>0;i--) {
+        const j=Math.floor(Math.random()*(i+1));
+        [routes[i],routes[j]]=[routes[j],routes[i]];
+      }
+      const top=routes.length-1;
+      if(top>0 && routes[top]===last) {
+        const j=Math.floor(Math.random()*top);
+        [routes[top],routes[j]]=[routes[j],routes[top]];
+      }
+    }
+    return routes.pop();
+  }
+  function run() {
+    timer=0;
+    if(!allowed()) return;
+    last=nextRoute();
+    svg.dataset.input=String(last);
+    const {steps,duration}=plans[last], start=performance.now();
+    function draw(now) {
+      const time=now-start;
+      for(const s of steps) {
+        const head=clamp((time-s.begin)/s.time)*s.length;
+        const tail=clamp((time-s.begin-s.tail)/s.time)*s.length;
+        const active=time>=s.begin && time<s.end;
+        const tip=active||head>tail?s.wire.getPointAtLength(head):null;
+        if(active){
+          s.head.setAttribute("cx",tip.x);s.head.setAttribute("cy",tip.y);
+          s.head.style.display="";
+        } else s.head.style.display="none";
+        if(head>tail){
+          // Draw the real subpath so the tail ends at the head at any SVG aspect ratio.
+          const start=s.wire.getPointAtLength(tail);
+          let d="M"+start.x+" "+start.y;
+          for(let i=1;i<s.points.length-1;i++){
+            if(s.distances[i]>tail&&s.distances[i]<head) d+="L"+s.points[i].x+" "+s.points[i].y;
+          }
+          s.light.setAttribute("d",d+"L"+tip.x+" "+tip.y);
+        } else if(s.light.hasAttribute("d")) s.light.removeAttribute("d");
+      }
+      if(time<duration) frame=requestAnimationFrame(draw);
+      else {
+        frame=0;clear();
+        timer=setTimeout(run,1500+Math.random()*2100);
+      }
+    }
+    frame=requestAnimationFrame(draw);
+  }
+  function sync() {
+    const next=allowed();
+    if(next===enabled) return;
+    enabled=next;
+    clearTimeout(timer);cancelAnimationFrame(frame);timer=frame=0;clear();
+    if(enabled) timer=setTimeout(run,190+Math.random()*230);
+  }
+  new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:["data-tone","data-motion"]});
+  const hero=svg.closest(".hero"), origin=hero.querySelector(".circuit-origin"), panel=hero.querySelector(".expert-panel");
+  function fitWires() {
+    const box=hero.getBoundingClientRect(), word=origin.getBoundingClientRect(), card=panel.getBoundingClientRect();
+    const start=word.top+word.height*.5-box.top;
+    const under=card.bottom-box.top+12;
+    // The upper input aligns with "300"; the lower branches pass below the skills card.
+    const height=Math.max(110,300*(under-start)/(254-59));
+    const left=Math.max(0,word.right-box.left+4);
+    // Keep the white core 2.4 CSS px across, even when the circuit is stretched.
+    const rx=1.2*800/Math.max(1,box.width-left), ry=1.2*300/height;
+    for(const {head} of edges){
+      head.setAttribute("rx",rx);
+      head.setAttribute("ry",ry);
+    }
+    svg.style.setProperty("--wire-left",left+"px");
+    svg.style.setProperty("--wire-top",start-height*59/300+"px");
+    svg.style.setProperty("--wire-height",height+"px");
+  }
+  const layout=new ResizeObserver(fitWires);
+  for(const element of [hero,hero.querySelector(".architecture-case"),panel]) layout.observe(element);
+  document.fonts.ready.then(fitWires);
+  fitWires();
+  new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;sync()}).observe(hero);
+  document.addEventListener("visibilitychange",sync);
+  sync();
+})();</script>
+</body></html>
